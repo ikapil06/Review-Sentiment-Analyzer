@@ -1,0 +1,7 @@
+pandas
+scikit-learn>=1.4
+numpy
+joblib
+matplotlib
+vaderSentiment
+streamlit>=1.50

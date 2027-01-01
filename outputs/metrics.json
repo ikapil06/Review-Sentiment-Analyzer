@@ -1,0 +1,130 @@
+{
+  "train": 132504,
+  "test": 33029,
+  "models": [
+    {
+      "model": "Always positive",
+      "accuracy": 0.7869,
+      "macro_f1": 0.2936,
+      "f1_negative": 0.0,
+      "f1_neutral": 0.0,
+      "f1_positive": 0.8808
+    },
+    {
+      "model": "VADER lexicon",
+      "accuracy": 0.8862,
+      "macro_f1": 0.6656,
+      "f1_negative": 0.7921,
+      "f1_neutral": 0.2632,
+      "f1_positive": 0.9416
+    },
+    {
+      "model": "Logistic regression",
+      "accuracy": 0.9339,
+      "macro_f1": 0.7931,
+      "f1_negative": 0.8791,
+      "f1_neutral": 0.5315,
+      "f1_positive": 0.9686
+    },
+    {
+      "model": "Logistic regression, balanced classes",
+      "accuracy": 0.9196,
+      "macro_f1": 0.7719,
+      "f1_negative": 0.8528,
+      "f1_neutral": 0.5032,
+      "f1_positive": 0.9596
+    }
+  ],
+  "chosen": "Logistic regression",
+  "confusion": [
+    [
+      4545,
+      165,
+      423
+    ],
+    [
+      366,
+      831,
+      708
+    ],
+    [
+      296,
+      226,
+      25469
+    ]
+  ],
+  "errors": [
+    {
+      "text": "wonderful. best laptop but only problem is battery backup",
+      "Rate": 4.0,
+      "Sentiment": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "text": "fair. quality products",
+      "Rate": 3.0,
+      "Sentiment": "negative",
+      "predicted": "positive"
+    },
+    {
+      "text": "design and features is super but inside the pocket stich line its reject im not much satisfied",
+      "Rate": 4.0,
+      "Sentiment": "negative",
+      "predicted": "positive"
+    },
+    {
+      "text": "good. giving this table a 3 star only because despite how great it looksit shakes while writing and hence not the best for students who needs to write a lot of notes",
+      "Rate": 3.0,
+      "Sentiment": "negative",
+      "predicted": "positive"
+    },
+    {
+      "text": "over size",
+      "Rate": 3.0,
+      "Sentiment": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "text": "moderate. this product is too wrost",
+      "Rate": 2.0,
+      "Sentiment": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "nice. sir why only two filter there must be 3 right and what amount does a filter cost",
+      "Rate": 3.0,
+      "Sentiment": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "text": "absolute rubbish!. ordered green colour bag but received red colour bag please accept the return and send the correct green colour fashion deck h nonelectric 2 l hot water bag",
+      "Rate": 1.0,
+      "Sentiment": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "they are good but not superb value for money",
+      "Rate": 4.0,
+      "Sentiment": "negative",
+      "predicted": "positive"
+    },
+    {
+      "text": "value-for-money. packing is very goodbut bowl size is too small",
+      "Rate": 4.0,
+      "Sentiment": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "text": "simply awesome. we just unpacked evening we will try batter",
+      "Rate": 5.0,
+      "Sentiment": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "text": "good choice. this product is ok",
+      "Rate": 4.0,
+      "Sentiment": "neutral",
+      "predicted": "positive"
+    }
+  ]
+}

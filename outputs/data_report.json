@@ -1,0 +1,19 @@
+{
+  "rows_in_file": 205052,
+  "removed_broken_rating_or_no_text": 272,
+  "removed_duplicates": 39247,
+  "rows_used": 165533,
+  "no_review_title": 24664,
+  "labels": {
+    "positive": 130507,
+    "negative": 25845,
+    "neutral": 9181
+  },
+  "average_rating_by_label": {
+    "negative": 1.61,
+    "neutral": 3.27,
+    "positive": 4.6
+  },
+  "train": 132504,
+  "test": 33029
+}
